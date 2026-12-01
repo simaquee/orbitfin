@@ -6,6 +6,10 @@ Organizador financeiro pessoal (identidade Grupo Marte): receitas e despesas, li
 - **Backend:** Xano (API REST + PostgreSQL + JWT), versionado em XanoScript em `src/xano/`
 - **Metodologia:** [OpenSpec](https://openspec.dev)
 
+## Documentação
+
+https://docs.google.com/document/d/1d-yE6M1fMgpb6Jz3iGh0RlEYkBxCny1xQZwWTIL3um0/edit?tab=t.37fllkpq9pf
+
 ## Estrutura
 
 ```
